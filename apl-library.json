@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkdyplsapi",
+  "package": "aliyun-python-sdk-dyplsapi",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkdyplsapi للغة APL",
+  "description": "مكتبة aliyunsdkdyplsapi للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkdyplsapi.",
+  "entry": "aliyunsdkdyplsapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-dyplsapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkdyplsapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkdyplsapi"
+}
